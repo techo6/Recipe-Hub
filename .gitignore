@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+
+# Database file
+recipes.db
+
+# Any .pyc or .pyo files
+*.pyc
+*.pyo
+
+# IDE-specific files
+.vscode/
+__pycache__/
